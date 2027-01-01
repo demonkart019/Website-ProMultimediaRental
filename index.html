@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProMultimediaRental | Sewa & Rental Multimedia Profesional</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans untuk kesan modern & elegan -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#FAFAFA] text-slate-800 antialiased">
+
+    <!-- 1. NAVBAR -->
+    <header class="bg-white/90 backdrop-blur-md border-b border-slate-200/70 sticky top-0 z-50">
+        <div class="container mx-auto px-5 py-4 flex justify-between items-center max-w-6xl">
+            <a href="#" class="flex items-center space-x-2.5">
+                <div class="w-9 h-9 bg-slate-900 text-amber-400 rounded-lg flex items-center justify-center">
+                    <i class="fa-solid fa-video text-sm"></i>
+                </div>
+                <span class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900">PRO<span class="text-amber-600">MULTIMEDIA</span><span class="text-slate-900">RENTAL</span></span>
+            </a>
+
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#katalog" class="hover:text-slate-900 transition">Katalog Alat</a>
+                <a href="#ukuran-tv" class="hover:text-slate-900 transition">Pilihan TV</a>
+                <a href="#keunggulan" class="hover:text-slate-900 transition">Keunggulan</a>
+                <a href="#hubungi-kami" class="hover:text-slate-900 transition">Hubungi Kami</a>
+            </nav>
+
+            <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20tanya%20ketersediaan%20sewa%20alat%20multimedia." 
+               target="_blank" 
+               class="bg-slate-900 hover:bg-slate-800 text-white px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold flex items-center space-x-2 transition shadow-sm">
+                <i class="fa-brands fa-whatsapp text-green-400 text-base"></i>
+                <span>0857-9545-0134</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative bg-slate-950 text-white py-20 md:py-28 px-5 overflow-hidden">
+        <!-- Efek cahaya elegan di latar belakang -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-amber-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+        
+        <div class="container mx-auto max-w-4xl text-center relative z-10">
+            <span class="inline-block border border-amber-400/40 bg-amber-400/10 text-amber-300 text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-full mb-6">
+                ProMultimediaRental & Event Equipment
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+                Solusi Sewa Peralatan Multimedia <span class="text-amber-400">Terlengkap & Elegan</span>
+            </h1>
+            <p class="text-slate-400 text-base sm:text-lg mt-5 max-w-2xl mx-auto leading-relaxed font-light">
+                Menyediakan kebutuhan seminar, pameran, wedding, dan corporate event dengan unit terawat: Kamera, Screen Projector, Printer, Kipas Angin, hingga TV LED ukuran 20" sampai 100".
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20memesan%20peralatan%20multimedia%20untuk%20acara%20saya." 
+                   target="_blank" 
+                   class="w-full sm:w-auto bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition flex items-center justify-center space-x-2.5 text-sm sm:text-base">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Cek Ketersediaan & Harga</span>
+                </a>
+                <a href="#katalog" 
+                   class="w-full sm:w-auto border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white font-medium px-8 py-4 rounded-xl transition text-sm sm:text-base">
+                    Lihat Katalog Alat
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. KATALOG ALAT UTAMA -->
+    <section id="katalog" class="py-20 container mx-auto px-5 max-w-6xl">
+        <div class="text-center max-w-xl mx-auto mb-14">
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Katalog Rental Kami</h2>
+            <p class="text-slate-500 text-sm sm:text-base mt-2">Pilih peralatan yang Anda butuhkan dan langsung booking melalui WhatsApp.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Item 1: Kamera -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 p-6 flex flex-col justify-between hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition duration-300">
+                <div>
+                    <div class="w-12 h-12 bg-slate-900 text-amber-400 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Camera & Video</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Sewa kamera profesional untuk dokumentasi foto, video, hingga kebutuhan live streaming acara Anda.</p>
+                </div>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20tanya%20sewa%20Camera." target="_blank" 
+                   class="mt-6 w-full py-2.5 px-4 bg-slate-50 hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-200 rounded-xl text-xs font-semibold flex items-center justify-center space-x-2 transition">
+                    <i class="fa-brands fa-whatsapp text-sm text-green-500"></i>
+                    <span>Booking Camera</span>
+                </a>
+            </div>
+
+            <!-- Item 2: TV 20-100 Inch -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 p-6 flex flex-col justify-between hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition duration-300">
+                <div>
+                    <div class="w-12 h-12 bg-slate-900 text-amber-400 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">TV LED (20" - 100")</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Tersedia lengkap ukuran 20 inch hingga 100 inch lengkap dengan standing bracket kokoh & kabel HDMI.</p>
+                </div>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20tanya%20sewa%20TV%20LED." target="_blank" 
+                   class="mt-6 w-full py-2.5 px-4 bg-slate-50 hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-200 rounded-xl text-xs font-semibold flex items-center justify-center space-x-2 transition">
+                    <i class="fa-brands fa-whatsapp text-sm text-green-500"></i>
+                    <span>Booking TV LED</span>
+                </a>
+            </div>
+
+            <!-- Item 3: Screen Projector -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 p-6 flex flex-col justify-between hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition duration-300">
+                <div>
+                    <div class="w-12 h-12 bg-slate-900 text-amber-400 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Screen Projector</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Layar proyektor jernih (tripod & fast-fold) berbagai ukuran untuk presentasi, rapat, maupun nobar.</p>
+                </div>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20tanya%20sewa%20Screen%20Projector." target="_blank" 
+                   class="mt-6 w-full py-2.5 px-4 bg-slate-50 hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-200 rounded-xl text-xs font-semibold flex items-center justify-center space-x-2 transition">
+                    <i class="fa-brands fa-whatsapp text-sm text-green-500"></i>
+                    <span>Booking Screen</span>
+                </a>
+            </div>
+
+            <!-- Item 4: Kipas Angin -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 p-6 flex flex-col justify-between hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition duration-300">
+                <div>
+                    <div class="w-12 h-12 bg-slate-900 text-amber-400 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-fan"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Kipas Angin Event</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Misty fan / kipas angin blower bertenaga besar untuk menjaga ruangan atau tenda outdoor tetap sejuk & nyaman.</p>
+                </div>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20tanya%20sewa%20Kipas%20Angin." target="_blank" 
+                   class="mt-6 w-full py-2.5 px-4 bg-slate-50 hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-200 rounded-xl text-xs font-semibold flex items-center justify-center space-x-2 transition">
+                    <i class="fa-brands fa-whatsapp text-sm text-green-500"></i>
+                    <span>Booking Kipas Angin</span>
+                </a>
+            </div>
+
+            <!-- Item 5: Rental Printer -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 p-6 flex flex-col justify-between hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition duration-300">
+                <div>
+                    <div class="w-12 h-12 bg-slate-900 text-amber-400 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-print"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Rental Printer</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Sewa printer warna & hitam-putih (A4/A3) untuk kebutuhan registrasi event, seminar, kantor, maupun cetak dokumen cepat.</p>
+                </div>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20tanya%20sewa%20Printer." target="_blank" 
+                   class="mt-6 w-full py-2.5 px-4 bg-slate-50 hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-200 rounded-xl text-xs font-semibold flex items-center justify-center space-x-2 transition">
+                    <i class="fa-brands fa-whatsapp text-sm text-green-500"></i>
+                    <span>Booking Printer</span>
+                </a>
+            </div>
+
+            <!-- Item 6: Paket Custom -->
+            <div class="bg-slate-900 text-white rounded-2xl border border-slate-800 p-6 flex flex-col justify-between hover:shadow-xl hover:-translate-y-1 transition duration-300">
+                <div>
+                    <div class="w-12 h-12 bg-amber-500 text-slate-950 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Paket Event Custom</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Butuh kombinasi beberapa alat sekaligus? Dapatkan penawaran harga paket spesial untuk acara perusahaan atau event besar.</p>
+                </div>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20tanya%20Paket%20Event%20Custom." target="_blank" 
+                   class="mt-6 w-full py-2.5 px-4 bg-amber-500 hover:bg-amber-400 text-slate-950 rounded-xl text-xs font-bold flex items-center justify-center space-x-2 transition">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>Konsultasi Paket</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SPESIAL PILIHAN UKURAN TV (20" - 100") -->
+    <section id="ukuran-tv" class="bg-white py-20 border-y border-slate-200/70">
+        <div class="container mx-auto px-5 max-w-5xl">
+            <div class="text-center mb-12">
+                <span class="text-amber-600 font-bold text-xs tracking-widest uppercase">Display Solution</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Pilihan Ukuran TV LED Lengkap</h2>
+                <p class="text-slate-500 text-sm mt-2">Klik ukuran yang Anda inginkan untuk langsung menanyakan harga sewa.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20sewa%20TV%2020-32%20Inch." target="_blank" class="group border border-slate-200 hover:border-amber-500 rounded-2xl p-5 text-center transition bg-slate-50 hover:bg-amber-50/30">
+                    <p class="text-xl font-extrabold text-slate-900 group-hover:text-amber-600">20" - 32"</p>
+                    <p class="text-xs text-slate-500 mt-1">Compact / Booth</p>
+                </a>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20sewa%20TV%2043%20Inch." target="_blank" class="group border border-slate-200 hover:border-amber-500 rounded-2xl p-5 text-center transition bg-slate-50 hover:bg-amber-50/30">
+                    <p class="text-xl font-extrabold text-slate-900 group-hover:text-amber-600">43 Inch</p>
+                    <p class="text-xs text-slate-500 mt-1">Small Meeting</p>
+                </a>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20sewa%20TV%2055-65%20Inch." target="_blank" class="group border border-slate-200 hover:border-amber-500 rounded-2xl p-5 text-center transition bg-slate-50 hover:bg-amber-50/30">
+                    <p class="text-xl font-extrabold text-slate-900 group-hover:text-amber-600">55" - 65"</p>
+                    <p class="text-xs text-slate-500 mt-1">Most Popular</p>
+                </a>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20sewa%20TV%2075-85%20Inch." target="_blank" class="group border border-slate-200 hover:border-amber-500 rounded-2xl p-5 text-center transition bg-slate-50 hover:bg-amber-50/30">
+                    <p class="text-xl font-extrabold text-slate-900 group-hover:text-amber-600">75" - 85"</p>
+                    <p class="text-xs text-slate-500 mt-1">Big Event</p>
+                </a>
+                <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20sewa%20TV%20100%20Inch." target="_blank" class="col-span-2 sm:col-span-1 group border border-slate-900 bg-slate-900 hover:bg-amber-500 hover:border-amber-500 text-white hover:text-slate-950 rounded-2xl p-5 text-center transition shadow-md">
+                    <p class="text-xl font-extrabold">100 Inch</p>
+                    <p class="text-xs text-amber-400 group-hover:text-slate-900 mt-1 font-semibold">Ultra Large</p>
+                </a>
+            </div>
+
+            <!-- SHORTCUT KATALOG & PRICELIST PDF -->
+            <div class="mt-10 text-center">
+                <a href="https://docs.google.com/presentation/d/1G-EMX729sCO15KFr8puYIXQB-W_XoTmX/edit?usp=drive_link&ouid=101866667783946699452&rtpof=true&sd=true" 
+                   target="_blank" 
+                   class="inline-flex items-center space-x-2.5 bg-slate-900 hover:bg-slate-800 text-white font-semibold px-7 py-3.5 rounded-xl shadow-md transition duration-300 text-sm">
+                    <i class="fa-solid fa-file-pdf text-amber-400 text-lg"></i>
+                    <span>Lihat Katalog & Pricelist 2026 (PDF)</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. KEUNGGULAN -->
+    <section id="keunggulan" class="py-20 container mx-auto px-5 max-w-5xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-4">
+                <i class="fa-solid fa-gem text-amber-500 text-2xl mb-3"></i>
+                <h4 class="font-bold text-slate-900 mb-1">Unit Bersih & Prima</h4>
+                <p class="text-sm text-slate-500">Semua peralatan selalu dicek dan dibersihkan sebelum dikirim ke lokasi acara Anda.</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-truck-fast text-amber-500 text-2xl mb-3"></i>
+                <h4 class="font-bold text-slate-900 mb-1">Antar & Pasang Tepat Waktu</h4>
+                <p class="text-sm text-slate-500">Didukung tim teknisi berpengalaman yang siap melakukan instalasi rapi di lokasi.</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-headset text-amber-500 text-2xl mb-3"></i>
+                <h4 class="font-bold text-slate-900 mb-1">Konsultasi Fast Respon</h4>
+                <p class="text-sm text-slate-500">Bingung menentukan ukuran layar atau paket? Hubungi kami kapan saja via WhatsApp.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. HUBUNGI KAMI (SESUAI GAMBAR REFERENSI, TANPA FORM KIRIM PESAN) -->
+    <section id="hubungi-kami" class="bg-white py-20 px-5 border-t border-slate-200/70">
+        <div class="container mx-auto max-w-xl">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 text-center mb-12">Hubungi Kami</h2>
+            
+            <div class="space-y-6">
+                <div>
+                    <h3 class="text-lg font-bold text-slate-900">Informasi Kontak Resmi</h3>
+                    <p class="text-sm text-slate-500 mt-1.5">Silakan kunjungi kantor kami atau hubungi melalui kontak di bawah ini untuk respon kilat.</p>
+                </div>
+
+                <div class="space-y-5 pt-2">
+                    <!-- Alamat Kantor -->
+                    <div class="flex items-start space-x-4">
+                        <div class="w-6 text-center pt-0.5 text-blue-600 text-lg flex-shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-900">Alamat Kantor</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed mt-0.5">
+                                Jl. Gg. Mht No.34, RT.12/RW.7, Kb. Kosong, Kec. Kemayoran, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10630, Indonesia(Jl. Gg. Mht No.34, RT.12/RW.7, Kb. Kosong, Kec. Kemayoran, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10630, Indonesia)
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Telepon / WhatsApp -->
+                    <div class="flex items-start space-x-4">
+                        <div class="w-6 text-center pt-0.5 text-blue-600 text-lg flex-shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-900">Telepon / WhatsApp</h4>
+                            <a href="https://wa.me/6285795450134" target="_blank" class="text-sm text-slate-600 hover:text-blue-600 transition mt-0.5 inline-block">
+                                +62 857-9545-0134
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="flex items-start space-x-4">
+                        <div class="w-6 text-center pt-0.5 text-blue-600 text-lg flex-shrink-0">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-900">Email</h4>
+                            <a href="mailto:osmmarketing01@gmail.com" class="text-sm text-slate-600 hover:text-blue-600 transition mt-0.5 inline-block">
+                                osmmarketing01@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Jam Operasional -->
+                    <div class="flex items-start space-x-4">
+                        <div class="w-6 text-center pt-0.5 text-blue-600 text-lg flex-shrink-0">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-900">Jam Operasional</h4>
+                            <p class="text-sm text-slate-600 mt-0.5">
+                                Senin - minggu: 06.00 - 20.00 WIB
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER & HAK CIPTA (PERSIS SEPERTI GAMBAR REFERENSI) -->
+    <footer class="bg-[#0B1221] text-white py-12 px-5 text-center">
+        <div class="container mx-auto max-w-2xl">
+            <div class="flex items-center justify-center space-x-2 mb-4">
+                <i class="fa-solid fa-video text-amber-400 text-xl"></i>
+                <span class="text-xl font-extrabold tracking-tight">PRO<span class="text-amber-500">MULTIMEDIA</span>RENTAL</span>
+            </div>
+            <p class="text-xs font-bold text-white mb-1">Cara Pemesanan Sangat Mudah:</p>
+            <p class="text-xs text-slate-400 max-w-md mx-auto leading-relaxed">
+                Klik salah satu tombol WhatsApp di atas -&gt; Kirim pesan otomatis -&gt; Tim kami akan langsung membalas dan menjadwalkan pengiriman unit.
+            </p>
+            <div class="border-t border-slate-800/80 my-6 max-w-lg mx-auto"></div>
+            <p class="text-xs text-slate-400">
+                &copy; 2026 ProMultimediaRental. Seluruh Hak Cipta Dilindungi.
+            </p>
+        </div>
+    </footer>
+
+    <!-- TOMBOL WHATSAPP MELAYANG (FLOATING) -->
+    <a href="https://wa.me/6285795450134?text=Halo%20ProMultimediaRental,%20saya%20ingin%20sewa%20alat%20multimedia." 
+       target="_blank" 
+       aria-label="Chat WhatsApp"
+       class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition duration-300 hover:scale-110 z-50">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+</html>
